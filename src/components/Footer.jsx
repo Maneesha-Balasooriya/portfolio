@@ -6,7 +6,13 @@ import {
   FaGithub, 
   FaEnvelope,
   FaCode,
-  FaCoffee
+  FaCoffee,
+  FaHome,
+  FaUser,
+  FaTools,
+  FaProjectDiagram,
+  FaBriefcase,
+  FaPhoneAlt
 } from 'react-icons/fa';
 import { SiReact } from 'react-icons/si';
 
@@ -20,7 +26,7 @@ const Footer = () => {
       position: 'relative',
       overflow: 'hidden',
       background: 'linear-gradient(180deg, #0a0a0a 0%, #1a1a2e 100%)',
-      borderTop: '1px solid rgba(139, 92, 246, 0.2)'
+      borderTop: '1px solid rgba(255, 255, 255, 0.1)'
     },
     bgEffect: {
       position: 'absolute',
@@ -28,8 +34,8 @@ const Footer = () => {
       left: 0,
       right: 0,
       bottom: 0,
-      background: `radial-gradient(circle at 20% 80%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
-                   radial-gradient(circle at 80% 20%, rgba(59, 130, 246, 0.1) 0%, transparent 50%)`,
+      background: `radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.03) 0%, transparent 50%),
+                   radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.03) 0%, transparent 50%)`,
       zIndex: 1
     },
     container: {
@@ -42,8 +48,8 @@ const Footer = () => {
     mainContent: {
       display: 'grid',
       gridTemplateColumns: '1fr',
-      gap: '40px',
-      marginBottom: '40px'
+      gap: '50px',
+      marginBottom: '50px'
     },
     brandSection: {
       display: 'flex',
@@ -55,40 +61,41 @@ const Footer = () => {
       display: 'flex',
       alignItems: 'center',
       gap: '15px',
-      marginBottom: '20px'
+      marginBottom: '25px'
     },
     logoIcon: {
-      width: '50px',
-      height: '50px',
-      borderRadius: '15px',
-      background: 'linear-gradient(45deg, #8b5cf6, #3b82f6)',
+      width: '60px',
+      height: '60px',
+      borderRadius: '20px',
+      background: 'rgba(255, 255, 255, 0.1)',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
-      color: 'white',
-      fontSize: '22px',
-      boxShadow: '0 10px 20px rgba(139, 92, 246, 0.3)',
-      animation: 'pulseLogo 3s ease-in-out infinite'
+      color: '#ffffff',
+      fontSize: '24px',
+      boxShadow: '0 15px 30px rgba(255, 255, 255, 0.1)',
+      animation: 'pulseLogo 3s ease-in-out infinite',
+      border: '1px solid rgba(255, 255, 255, 0.2)',
+      backdropFilter: 'blur(10px)'
     },
     brandText: {
-      fontSize: '28px',
+      fontSize: '32px',
       fontWeight: '800',
-      background: 'linear-gradient(45deg, #fff, #8b5cf6)',
-      WebkitBackgroundClip: 'text',
-      WebkitTextFillColor: 'transparent',
-      backgroundClip: 'text',
-      marginBottom: '5px'
+      color: '#ffffff',
+      marginBottom: '10px',
+      textShadow: '0 2px 10px rgba(255, 255, 255, 0.3)'
     },
     tagline: {
-      fontSize: '14px',
-      color: 'rgba(255, 255, 255, 0.6)',
-      maxWidth: '400px',
-      lineHeight: '1.6'
+      fontSize: '16px',
+      color: 'rgba(255, 255, 255, 0.7)',
+      maxWidth: '500px',
+      lineHeight: '1.6',
+      padding: '0 20px'
     },
     linksSection: {
       display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
-      gap: '30px'
+      gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
+      gap: '40px'
     },
     linksColumn: {
       display: 'flex',
@@ -97,90 +104,97 @@ const Footer = () => {
       textAlign: 'center'
     },
     columnTitle: {
-      fontSize: '18px',
+      fontSize: '20px',
       fontWeight: '600',
-      color: 'white',
-      marginBottom: '20px',
+      color: '#ffffff',
+      marginBottom: '25px',
       position: 'relative',
-      paddingBottom: '10px'
+      paddingBottom: '12px',
+      textShadow: '0 2px 4px rgba(255, 255, 255, 0.2)'
     },
     columnTitleUnderline: {
       position: 'absolute',
       bottom: 0,
       left: '50%',
       transform: 'translateX(-50%)',
-      width: '40px',
-      height: '3px',
-      background: 'linear-gradient(to right, #8b5cf6, #3b82f6)',
+      width: '60px',
+      height: '4px',
+      background: 'linear-gradient(to right, #ffffff, #cccccc)',
       borderRadius: '2px'
     },
     footerLinks: {
       display: 'flex',
       flexDirection: 'column',
-      gap: '12px'
+      gap: '15px'
     },
     footerLink: {
-      color: 'rgba(255, 255, 255, 0.6)',
+      color: 'rgba(255, 255, 255, 0.7)',
       textDecoration: 'none',
-      fontSize: '14px',
+      fontSize: '15px',
       transition: 'all 0.3s ease',
-      padding: '5px 0',
-      position: 'relative'
+      padding: '8px 0',
+      position: 'relative',
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+      gap: '10px'
     },
     linkHoverEffect: {
       position: 'absolute',
       bottom: 0,
       left: 0,
       width: '0',
-      height: '1px',
-      background: 'linear-gradient(to right, #8b5cf6, #3b82f6)',
+      height: '2px',
+      background: 'linear-gradient(to right, #ffffff, #cccccc)',
       transition: 'width 0.3s ease'
     },
     socialLinks: {
       display: 'flex',
       justifyContent: 'center',
       gap: '15px',
-      marginTop: '20px'
+      marginTop: '25px',
+      flexWrap: 'wrap'
     },
     socialLink: {
-      width: '45px',
-      height: '45px',
-      borderRadius: '12px',
+      width: '50px',
+      height: '50px',
+      borderRadius: '15px',
       background: 'rgba(255, 255, 255, 0.05)',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
-      color: 'white',
+      color: 'rgba(255, 255, 255, 0.9)',
       textDecoration: 'none',
-      fontSize: '18px',
+      fontSize: '20px',
       transition: 'all 0.3s ease',
-      border: '1px solid rgba(139, 92, 246, 0.1)',
+      border: '1px solid rgba(255, 255, 255, 0.1)',
       backdropFilter: 'blur(10px)'
     },
     bottomSection: {
       borderTop: '1px solid rgba(255, 255, 255, 0.1)',
-      paddingTop: '30px',
+      paddingTop: '40px',
       display: 'flex',
       flexDirection: 'column',
       alignItems: 'center',
-      gap: '20px'
+      gap: '30px'
     },
     scrollTopButton: {
-      width: '50px',
-      height: '50px',
+      width: '60px',
+      height: '60px',
       borderRadius: '50%',
-      background: 'linear-gradient(45deg, #8b5cf6, #3b82f6)',
-      border: 'none',
-      color: 'white',
+      background: 'rgba(255, 255, 255, 0.1)',
+      border: '1px solid rgba(255, 255, 255, 0.2)',
+      color: 'rgba(255, 255, 255, 0.9)',
       cursor: 'pointer',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
-      fontSize: '20px',
-      transition: 'all 0.3s ease',
-      boxShadow: '0 10px 20px rgba(139, 92, 246, 0.3)',
+      fontSize: '22px',
+      transition: 'all 0.4s ease',
+      boxShadow: '0 15px 30px rgba(255, 255, 255, 0.1)',
       position: 'relative',
-      overflow: 'hidden'
+      overflow: 'hidden',
+      backdropFilter: 'blur(10px)'
     },
     buttonGlow: {
       position: 'absolute',
@@ -191,13 +205,13 @@ const Footer = () => {
       height: '0',
       borderRadius: '50%',
       background: 'radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%)',
-      transition: 'all 0.3s ease'
+      transition: 'all 0.4s ease'
     },
     copyright: {
       display: 'flex',
       flexDirection: 'column',
       alignItems: 'center',
-      gap: '10px'
+      gap: '15px'
     },
     copyrightText: {
       color: 'rgba(255, 255, 255, 0.6)',
@@ -207,9 +221,11 @@ const Footer = () => {
     madeWith: {
       display: 'flex',
       alignItems: 'center',
-      gap: '8px',
+      gap: '10px',
       color: 'rgba(255, 255, 255, 0.6)',
-      fontSize: '14px'
+      fontSize: '15px',
+      flexWrap: 'wrap',
+      justifyContent: 'center'
     },
     techStack: {
       display: 'flex',
@@ -219,40 +235,52 @@ const Footer = () => {
     },
     reactIcon: {
       color: '#61DAFB',
-      animation: 'spin 4s linear infinite'
+      animation: 'spin 8s linear infinite'
     },
     heartIcon: {
-      color: '#ef4444',
+      color: '#ff6b6b',
       animation: 'pulse 2s ease-in-out infinite'
     },
     coffeeIcon: {
-      color: '#d97706',
+      color: '#d4a574',
       marginLeft: '5px'
     }
   };
 
-  // Quick links data
+  // Quick links with icons
   const quickLinks = [
-    { name: 'Home', href: '#hero' },
-    { name: 'About', href: '#about' },
-    { name: 'Skills', href: '#skills' },
-    { name: 'Projects', href: '#projects' },
-    { name: 'Experience', href: '#experience' },
-    { name: 'Contact', href: '#contact' }
+    { name: 'Home', href: '#hero', icon: <FaHome /> },
+    { name: 'About', href: '#about', icon: <FaUser /> },
+    { name: 'Skills', href: '#skills', icon: <FaTools /> },
+    { name: 'Projects', href: '#projects', icon: <FaProjectDiagram /> },
+    { name: 'Education', href: '#education', icon: <FaBriefcase /> },
+    { name: 'Contact', href: '#contact', icon: <FaPhoneAlt /> }
   ];
 
   // Contact info
   const contactInfo = [
     { icon: <FaEnvelope />, text: 'maneeshabalasooriya2002@gmail.com' },
-    { text: '+94 78 287 9933' },
-    { text: 'Gampaha, Sri Lanka' }
+    { icon: <FaPhoneAlt />, text: '+94 78 287 9933' },
+    { icon: <FaBriefcase />, text: 'Gampaha, Sri Lanka' }
   ];
 
   // Social links
   const socialLinks = [
-    { icon: <FaLinkedin />, href: 'https://linkedin.com/in/maneesha-balasooriya', color: '#0A66C2' },
-    { icon: <FaGithub />, href: 'https://github.com/Maneesha-Balasooriya', color: '#333' },
-    { icon: <FaEnvelope />, href: 'mailto:maneeshabalasooriya2002@gmail.com', color: '#EA4335' }
+    { 
+      icon: <FaLinkedin />, 
+      href: 'https://linkedin.com/in/maneesha-balasooriya', 
+      name: 'LinkedIn' 
+    },
+    { 
+      icon: <FaGithub />, 
+      href: 'https://github.com/Maneesha-Balasooriya', 
+      name: 'GitHub' 
+    },
+    { 
+      icon: <FaEnvelope />, 
+      href: 'mailto:maneeshabalasooriya2002@gmail.com', 
+      name: 'Email' 
+    }
   ];
 
   return (
@@ -283,7 +311,7 @@ const Footer = () => {
             {/* Quick Links */}
             <div style={styles.linksColumn}>
               <h3 style={styles.columnTitle}>
-                Quick Links
+                Navigation
                 <div style={styles.columnTitleUnderline}></div>
               </h3>
               <div style={styles.footerLinks}>
@@ -293,16 +321,21 @@ const Footer = () => {
                     href={link.href}
                     style={styles.footerLink}
                     onMouseEnter={(e) => {
-                      e.currentTarget.style.color = 'white';
-                      e.currentTarget.style.transform = 'translateX(5px)';
+                      e.currentTarget.style.color = '#ffffff';
+                      e.currentTarget.style.transform = 'translateX(8px)';
                       e.currentTarget.querySelector('.link-hover').style.width = '100%';
+                      e.currentTarget.querySelector('.link-icon').style.color = '#ffffff';
                     }}
                     onMouseLeave={(e) => {
-                      e.currentTarget.style.color = 'rgba(255, 255, 255, 0.6)';
+                      e.currentTarget.style.color = 'rgba(255, 255, 255, 0.7)';
                       e.currentTarget.style.transform = 'translateX(0)';
                       e.currentTarget.querySelector('.link-hover').style.width = '0';
+                      e.currentTarget.querySelector('.link-icon').style.color = 'rgba(255, 255, 255, 0.7)';
                     }}
                   >
+                    <span className="link-icon" style={{ color: 'rgba(255, 255, 255, 0.7)', transition: 'color 0.3s ease' }}>
+                      {link.icon}
+                    </span>
                     {link.name}
                     <span className="link-hover" style={styles.linkHoverEffect}></span>
                   </a>
@@ -313,7 +346,7 @@ const Footer = () => {
             {/* Contact Info */}
             <div style={styles.linksColumn}>
               <h3 style={styles.columnTitle}>
-                Contact Info
+                Get In Touch
                 <div style={styles.columnTitleUnderline}></div>
               </h3>
               <div style={styles.footerLinks}>
@@ -324,11 +357,22 @@ const Footer = () => {
                       ...styles.footerLink,
                       display: 'flex',
                       alignItems: 'center',
-                      gap: '10px',
-                      justifyContent: 'center'
+                      gap: '15px',
+                      justifyContent: 'center',
+                      cursor: 'default'
+                    }}
+                    onMouseEnter={(e) => {
+                      e.currentTarget.style.color = '#ffffff';
+                      e.currentTarget.querySelector('.contact-icon').style.color = '#ffffff';
+                    }}
+                    onMouseLeave={(e) => {
+                      e.currentTarget.style.color = 'rgba(255, 255, 255, 0.7)';
+                      e.currentTarget.querySelector('.contact-icon').style.color = 'rgba(255, 255, 255, 0.7)';
                     }}
                   >
-                    {info.icon && <span style={{ color: '#8b5cf6' }}>{info.icon}</span>}
+                    <span className="contact-icon" style={{ color: 'rgba(255, 255, 255, 0.7)', transition: 'color 0.3s ease' }}>
+                      {info.icon}
+                    </span>
                     <span>{info.text}</span>
                   </div>
                 ))}
@@ -341,8 +385,13 @@ const Footer = () => {
                 Connect With Me
                 <div style={styles.columnTitleUnderline}></div>
               </h3>
-              <p style={{ color: 'rgba(255, 255, 255, 0.6)', fontSize: '14px', marginBottom: '15px' }}>
-                Let's build something amazing together
+              <p style={{ 
+                color: 'rgba(255, 255, 255, 0.7)', 
+                fontSize: '15px', 
+                marginBottom: '25px',
+                lineHeight: '1.6'
+              }}>
+                Let's collaborate and build something amazing together
               </p>
               <div style={styles.socialLinks}>
                 {socialLinks.map((social, index) => (
@@ -352,15 +401,20 @@ const Footer = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     style={styles.socialLink}
+                    title={social.name}
                     onMouseEnter={(e) => {
-                      e.currentTarget.style.background = `rgba(${parseInt(social.color.slice(1, 3), 16)}, ${parseInt(social.color.slice(3, 5), 16)}, ${parseInt(social.color.slice(5, 7), 16)}, 0.2)`;
-                      e.currentTarget.style.transform = 'translateY(-5px)';
-                      e.currentTarget.style.border = `1px solid ${social.color}40`;
+                      e.currentTarget.style.background = 'rgba(255, 255, 255, 0.15)';
+                      e.currentTarget.style.transform = 'translateY(-8px) rotate(5deg)';
+                      e.currentTarget.style.color = '#ffffff';
+                      e.currentTarget.style.border = '1px solid rgba(255, 255, 255, 0.3)';
+                      e.currentTarget.style.boxShadow = '0 20px 40px rgba(255, 255, 255, 0.2)';
                     }}
                     onMouseLeave={(e) => {
                       e.currentTarget.style.background = 'rgba(255, 255, 255, 0.05)';
-                      e.currentTarget.style.transform = 'translateY(0)';
-                      e.currentTarget.style.border = '1px solid rgba(139, 92, 246, 0.1)';
+                      e.currentTarget.style.transform = 'translateY(0) rotate(0deg)';
+                      e.currentTarget.style.color = 'rgba(255, 255, 255, 0.9)';
+                      e.currentTarget.style.border = '1px solid rgba(255, 255, 255, 0.1)';
+                      e.currentTarget.style.boxShadow = 'none';
                     }}
                   >
                     {social.icon}
@@ -378,14 +432,18 @@ const Footer = () => {
             onClick={scrollToTop}
             style={styles.scrollTopButton}
             onMouseEnter={(e) => {
-              e.currentTarget.style.transform = 'translateY(-5px) scale(1.1)';
-              e.currentTarget.style.boxShadow = '0 15px 30px rgba(139, 92, 246, 0.4)';
+              e.currentTarget.style.transform = 'translateY(-8px) scale(1.15)';
+              e.currentTarget.style.boxShadow = '0 25px 50px rgba(255, 255, 255, 0.2)';
+              e.currentTarget.style.border = '1px solid rgba(255, 255, 255, 0.3)';
+              e.currentTarget.style.color = '#ffffff';
               e.currentTarget.querySelector('.button-glow').style.width = '100%';
               e.currentTarget.querySelector('.button-glow').style.height = '100%';
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.transform = 'translateY(0) scale(1)';
-              e.currentTarget.style.boxShadow = '0 10px 20px rgba(139, 92, 246, 0.3)';
+              e.currentTarget.style.boxShadow = '0 15px 30px rgba(255, 255, 255, 0.1)';
+              e.currentTarget.style.border = '1px solid rgba(255, 255, 255, 0.2)';
+              e.currentTarget.style.color = 'rgba(255, 255, 255, 0.9)';
               e.currentTarget.querySelector('.button-glow').style.width = '0';
               e.currentTarget.querySelector('.button-glow').style.height = '0';
             }}
@@ -423,7 +481,7 @@ const Footer = () => {
               opacity: 1;
             }
             50% { 
-              transform: scale(1.1); 
+              transform: scale(1.2); 
               opacity: 0.8;
             }
           }
@@ -431,11 +489,11 @@ const Footer = () => {
           @keyframes pulseLogo {
             0%, 100% { 
               transform: scale(1); 
-              box-shadow: 0 10px 20px rgba(139, 92, 246, 0.3);
+              box-shadow: 0 15px 30px rgba(255, 255, 255, 0.1);
             }
             50% { 
-              transform: scale(1.05); 
-              box-shadow: 0 15px 30px rgba(139, 92, 246, 0.5);
+              transform: scale(1.08); 
+              box-shadow: 0 25px 50px rgba(255, 255, 255, 0.2);
             }
           }
           
@@ -445,33 +503,30 @@ const Footer = () => {
           }
           
           /* Responsive Styles */
-          @media (min-width: 768px) {
-            .footer-main {
-              grid-template-columns: 1fr 2fr !important;
+          @media (max-width: 768px) {
+            .footer-links-section {
+              grid-template-columns: 1fr !important;
+              gap: 30px !important;
             }
-            .footer-brand {
-              align-items: flex-start !important;
-              text-align: left !important;
+            
+            .footer-logo-container {
+              flex-direction: column !important;
+              text-align: center !important;
             }
-            .footer-links-column {
-              align-items: flex-start !important;
-              text-align: left !important;
+            
+            .footer-brand-text {
+              font-size: 28px !important;
             }
-            .footer-social-links {
-              justify-content: flex-start !important;
-            }
-            .footer-contact-item {
-              justify-content: flex-start !important;
-            }
-            .footer-column-title-underline {
-              left: 0 !important;
-              transform: none !important;
+            
+            .footer-tagline {
+              font-size: 14px !important;
+              padding: 0 10px !important;
             }
           }
           
-          @media (min-width: 1024px) {
+          @media (min-width: 768px) and (max-width: 1024px) {
             .footer-links-section {
-              grid-template-columns: repeat(3, 1fr) !important;
+              grid-template-columns: repeat(2, 1fr) !important;
             }
           }
         `}

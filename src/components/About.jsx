@@ -11,7 +11,7 @@ const About = () => {
             <span className="gradient-text">About Me</span>
           </h2>
           <div className="title-line"></div>
-          <p className="section-subtitle">
+          <p className="section-subtitle" style={{ color: '#ffffff' }}>
             Get to know more about my career objectives and what drives me
           </p>
         </div>
@@ -24,18 +24,18 @@ const About = () => {
                 width: '48px',
                 height: '48px',
                 borderRadius: '50%',
-                background: 'linear-gradient(45deg, #8b5cf6, #3b82f6)',
+                background: 'linear-gradient(45deg, #ffffff, #f0f0f0)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 marginRight: '1rem'
               }}>
-                <FaBullseye style={{ fontSize: '1.5rem' }} />
+                <FaBullseye style={{ fontSize: '1.5rem', color: '#000000' }} />
               </div>
-              <h3 style={{ fontSize: '1.75rem', fontWeight: '700' }}>Career Objective</h3>
+              <h3 style={{ fontSize: '1.75rem', fontWeight: '700', color: '#ffffff' }}>Career Objective</h3>
             </div>
             <p style={{
-              color: 'rgba(255, 255, 255, 0.8)',
+              color: '#ffffff',
               lineHeight: '1.8',
               fontSize: '1.1rem'
             }}>
@@ -52,9 +52,9 @@ const About = () => {
             <div className="card">
               <div style={{ display: 'flex', alignItems: 'center', marginBottom: '1rem' }}>
                 <FaLightbulb style={{ fontSize: '1.5rem', color: '#fbbf24', marginRight: '1rem' }} />
-                <h4 style={{ fontSize: '1.25rem', fontWeight: '600' }}>Innovative Thinking</h4>
+                <h4 style={{ fontSize: '1.25rem', fontWeight: '600', color: '#ffffff' }}>Innovative Thinking</h4>
               </div>
-              <p style={{ color: 'rgba(255, 255, 255, 0.7)' }}>
+              <p style={{ color: '#ffffff' }}>
                 Passionate about creating novel solutions to complex problems through creative approaches.
               </p>
             </div>
@@ -62,9 +62,9 @@ const About = () => {
             <div className="card">
               <div style={{ display: 'flex', alignItems: 'center', marginBottom: '1rem' }}>
                 <FaUsers style={{ fontSize: '1.5rem', color: '#10b981', marginRight: '1rem' }} />
-                <h4 style={{ fontSize: '1.25rem', fontWeight: '600' }}>Team Collaboration</h4>
+                <h4 style={{ fontSize: '1.25rem', fontWeight: '600', color: '#ffffff' }}>Team Collaboration</h4>
               </div>
-              <p style={{ color: 'rgba(255, 255, 255, 0.7)' }}>
+              <p style={{ color: '#ffffff' }}>
                 Strong believer in teamwork and effective communication for project success.
               </p>
             </div>
@@ -72,9 +72,9 @@ const About = () => {
             <div className="card">
               <div style={{ display: 'flex', alignItems: 'center', marginBottom: '1rem' }}>
                 <FaRocket style={{ fontSize: '1.5rem', color: '#ef4444', marginRight: '1rem' }} />
-                <h4 style={{ fontSize: '1.25rem', fontWeight: '600' }}>Quick Learning</h4>
+                <h4 style={{ fontSize: '1.25rem', fontWeight: '600', color: '#ffffff' }}>Quick Learning</h4>
               </div>
-              <p style={{ color: 'rgba(255, 255, 255, 0.7)' }}>
+              <p style={{ color: '#ffffff' }}>
                 Fast learner with ability to quickly adapt to new technologies and methodologies.
               </p>
             </div>
@@ -84,20 +84,20 @@ const About = () => {
         {/* Stats */}
         <div className="grid grid-cols-4" style={{ gap: '1.5rem', marginTop: '4rem' }}>
           <div className="card text-center">
-            <div style={{ fontSize: '3rem', fontWeight: '700', marginBottom: '0.5rem' }} className="gradient-text">10+</div>
-            <div style={{ color: 'rgba(255, 255, 255, 0.7)' }}>Projects</div>
+            <div style={{ fontSize: '3rem', fontWeight: '700', marginBottom: '0.5rem', color: '#ffffff' }}>10+</div>
+            <div style={{ color: '#ffffff' }}>Projects</div>
           </div>
           <div className="card text-center">
-            <div style={{ fontSize: '3rem', fontWeight: '700', marginBottom: '0.5rem' }} className="gradient-text">5+</div>
-            <div style={{ color: 'rgba(255, 255, 255, 0.7)' }}>Technologies</div>
+            <div style={{ fontSize: '3rem', fontWeight: '700', marginBottom: '0.5rem', color: '#ffffff' }}>5+</div>
+            <div style={{ color: '#ffffff' }}>Technologies</div>
           </div>
           <div className="card text-center">
-            <div style={{ fontSize: '3rem', fontWeight: '700', marginBottom: '0.5rem' }} className="gradient-text">3.0</div>
-            <div style={{ color: 'rgba(255, 255, 255, 0.7)' }}>Current GPA</div>
+            <div style={{ fontSize: '3rem', fontWeight: '700', marginBottom: '0.5rem', color: '#ffffff' }}>3.0</div>
+            <div style={{ color: '#ffffff' }}>Current GPA</div>
           </div>
           <div className="card text-center">
-            <div style={{ fontSize: '3rem', fontWeight: '700', marginBottom: '0.5rem' }} className="gradient-text">2+</div>
-            <div style={{ color: 'rgba(255, 255, 255, 0.7)' }}>Languages</div>
+            <div style={{ fontSize: '3rem', fontWeight: '700', marginBottom: '0.5rem', color: '#ffffff' }}>2+</div>
+            <div style={{ color: '#ffffff' }}>Languages</div>
           </div>
         </div>
       </div>

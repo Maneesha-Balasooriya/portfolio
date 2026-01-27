@@ -13,10 +13,10 @@ const Header = () => {
             <div className="animate-pulse" style={{
               width: '40px',
               height: '40px',
-              background: 'linear-gradient(45deg, #8b5cf6, #3b82f6)',
+              background: 'linear-gradient(45deg, #847f92, #f6f7f9)',
               borderRadius: '50%'
             }}></div>
-            <span className="gradient-text">MB</span>
+            
           </a>
           
           <div className="nav-menu">

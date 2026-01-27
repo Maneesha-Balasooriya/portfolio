@@ -127,18 +127,13 @@ const Projects = () => {
     title: {
       fontSize: '48px',
       fontWeight: '700',
-      marginBottom: '16px'
-    },
-    gradientText: {
-      background: 'linear-gradient(45deg, #8b5cf6, #3b82f6, #ec4899)',
-      WebkitBackgroundClip: 'text',
-      WebkitTextFillColor: 'transparent',
-      backgroundClip: 'text'
+      marginBottom: '16px',
+      color: '#ffffff'
     },
     titleLine: {
       width: '96px',
       height: '4px',
-      background: 'linear-gradient(45deg, #8b5cf6, #3b82f6)',
+      background: 'linear-gradient(45deg, #ffffff, #cccccc)',
       margin: '0 auto 24px',
       borderRadius: '2px'
     },
@@ -162,14 +157,16 @@ const Projects = () => {
       border: 'none',
       background: 'rgba(255, 255, 255, 0.1)',
       backdropFilter: 'blur(10px)',
-      color: 'white',
+      color: 'rgba(255, 255, 255, 0.9)',
       cursor: 'pointer',
       transition: 'all 0.3s ease',
       fontSize: '14px',
       fontWeight: '500'
     },
     filterButtonActive: {
-      background: 'linear-gradient(45deg, #8b5cf6, #3b82f6)'
+      background: 'rgba(255, 255, 255, 0.2)',
+      color: '#ffffff',
+      border: '1px solid rgba(255, 255, 255, 0.3)'
     },
     gridContainer: {
       display: 'grid',
@@ -177,9 +174,9 @@ const Projects = () => {
       gap: '24px'
     },
     projectCard: {
-      background: 'rgba(255, 255, 255, 0.1)',
+      background: 'rgba(255, 255, 255, 0.05)',
       backdropFilter: 'blur(10px)',
-      border: '1px solid rgba(255, 255, 255, 0.2)',
+      border: '1px solid rgba(255, 255, 255, 0.1)',
       borderRadius: '16px',
       overflow: 'hidden',
       transition: 'all 0.3s ease',
@@ -195,10 +192,11 @@ const Projects = () => {
       width: '48px',
       height: '48px',
       borderRadius: '12px',
-      background: 'linear-gradient(45deg, rgba(139, 92, 246, 0.2), rgba(59, 130, 246, 0.2))',
+      background: 'rgba(255, 255, 255, 0.1)',
       display: 'flex',
       alignItems: 'center',
-      justifyContent: 'center'
+      justifyContent: 'center',
+      border: '1px solid rgba(255, 255, 255, 0.2)'
     },
     statusBadge: {
       padding: '4px 12px',
@@ -207,18 +205,21 @@ const Projects = () => {
       fontWeight: '600'
     },
     statusCompleted: {
-      background: 'rgba(34, 197, 94, 0.2)',
-      color: '#4ade80'
+      background: 'rgba(255, 255, 255, 0.1)',
+      color: '#ffffff',
+      border: '1px solid rgba(255, 255, 255, 0.2)'
     },
     statusInProgress: {
-      background: 'rgba(245, 158, 11, 0.2)',
-      color: '#fbbf24'
+      background: 'rgba(255, 255, 255, 0.1)',
+      color: '#fbbf24',
+      border: '1px solid rgba(255, 255, 255, 0.2)'
     },
     projectTitle: {
       fontSize: '20px',
       fontWeight: '600',
       marginBottom: '12px',
-      transition: 'color 0.3s ease'
+      color: '#ffffff',
+      transition: 'all 0.3s ease'
     },
     projectDescription: {
       color: 'rgba(255, 255, 255, 0.7)',
@@ -236,7 +237,9 @@ const Projects = () => {
       padding: '4px 12px',
       borderRadius: '20px',
       fontSize: '12px',
-      background: 'rgba(255, 255, 255, 0.1)'
+      background: 'rgba(255, 255, 255, 0.1)',
+      color: 'rgba(255, 255, 255, 0.9)',
+      border: '1px solid rgba(255, 255, 255, 0.2)'
     },
     cardFooter: {
       display: 'flex',
@@ -248,10 +251,11 @@ const Projects = () => {
     detailsButton: {
       background: 'none',
       border: 'none',
-      color: '#8b5cf6',
+      color: 'rgba(255, 255, 255, 0.9)',
       fontSize: '14px',
       cursor: 'pointer',
-      padding: '8px 0'
+      padding: '8px 0',
+      transition: 'all 0.3s ease'
     },
     iconButtons: {
       display: 'flex',
@@ -261,8 +265,8 @@ const Projects = () => {
       padding: '8px',
       borderRadius: '8px',
       background: 'rgba(255, 255, 255, 0.05)',
-      border: 'none',
-      color: 'white',
+      border: '1px solid rgba(255, 255, 255, 0.1)',
+      color: 'rgba(255, 255, 255, 0.9)',
       cursor: 'pointer',
       display: 'flex',
       alignItems: 'center',
@@ -276,7 +280,7 @@ const Projects = () => {
       <div style={styles.container}>
         <div style={styles.textCenter}>
           <h2 style={styles.title}>
-            <span style={styles.gradientText}>Projects</span>
+            Projects
           </h2>
           <div style={styles.titleLine}></div>
           <p style={styles.subtitle}>
@@ -296,12 +300,14 @@ const Projects = () => {
               }}
               onMouseEnter={(e) => {
                 if (selectedCategory !== category.id) {
-                  e.currentTarget.style.background = 'rgba(255, 255, 255, 0.2)';
+                  e.currentTarget.style.background = 'rgba(255, 255, 255, 0.15)';
+                  e.currentTarget.style.color = '#ffffff';
                 }
               }}
               onMouseLeave={(e) => {
                 if (selectedCategory !== category.id) {
                   e.currentTarget.style.background = 'rgba(255, 255, 255, 0.1)';
+                  e.currentTarget.style.color = 'rgba(255, 255, 255, 0.9)';
                 }
               }}
             >
@@ -318,12 +324,14 @@ const Projects = () => {
               style={styles.projectCard}
               onMouseEnter={(e) => {
                 e.currentTarget.style.transform = 'translateY(-10px)';
-                e.currentTarget.style.background = 'rgba(255, 255, 255, 0.15)';
-                e.currentTarget.style.boxShadow = '0 20px 40px rgba(0, 0, 0, 0.3)';
+                e.currentTarget.style.background = 'rgba(255, 255, 255, 0.08)';
+                e.currentTarget.style.border = '1px solid rgba(255, 255, 255, 0.2)';
+                e.currentTarget.style.boxShadow = '0 20px 40px rgba(255, 255, 255, 0.1)';
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.transform = 'translateY(0)';
-                e.currentTarget.style.background = 'rgba(255, 255, 255, 0.1)';
+                e.currentTarget.style.background = 'rgba(255, 255, 255, 0.05)';
+                e.currentTarget.style.border = '1px solid rgba(255, 255, 255, 0.1)';
                 e.currentTarget.style.boxShadow = 'none';
               }}
             >
@@ -344,10 +352,12 @@ const Projects = () => {
               <h3 
                 style={styles.projectTitle}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.color = '#8b5cf6';
+                  e.currentTarget.style.color = '#ffffff';
+                  e.currentTarget.style.textShadow = '0 0 10px rgba(255, 255, 255, 0.5)';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.color = 'white';
+                  e.currentTarget.style.color = '#ffffff';
+                  e.currentTarget.style.textShadow = 'none';
                 }}
               >
                 {project.title}
@@ -362,6 +372,14 @@ const Projects = () => {
                   <span
                     key={idx}
                     style={styles.techTag}
+                    onMouseEnter={(e) => {
+                      e.currentTarget.style.background = 'rgba(255, 255, 255, 0.2)';
+                      e.currentTarget.style.color = '#ffffff';
+                    }}
+                    onMouseLeave={(e) => {
+                      e.currentTarget.style.background = 'rgba(255, 255, 255, 0.1)';
+                      e.currentTarget.style.color = 'rgba(255, 255, 255, 0.9)';
+                    }}
                   >
                     {tech}
                   </span>
@@ -372,10 +390,12 @@ const Projects = () => {
                 <button 
                   style={styles.detailsButton}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.color = '#a78bfa';
+                    e.currentTarget.style.color = '#ffffff';
+                    e.currentTarget.style.textShadow = '0 0 10px rgba(255, 255, 255, 0.5)';
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.color = '#8b5cf6';
+                    e.currentTarget.style.color = 'rgba(255, 255, 255, 0.9)';
+                    e.currentTarget.style.textShadow = 'none';
                   }}
                 >
                   View Details →
@@ -385,9 +405,13 @@ const Projects = () => {
                     style={styles.iconButton}
                     onMouseEnter={(e) => {
                       e.currentTarget.style.background = 'rgba(255, 255, 255, 0.1)';
+                      e.currentTarget.style.border = '1px solid rgba(255, 255, 255, 0.3)';
+                      e.currentTarget.style.color = '#ffffff';
                     }}
                     onMouseLeave={(e) => {
                       e.currentTarget.style.background = 'rgba(255, 255, 255, 0.05)';
+                      e.currentTarget.style.border = '1px solid rgba(255, 255, 255, 0.1)';
+                      e.currentTarget.style.color = 'rgba(255, 255, 255, 0.9)';
                     }}
                   >
                     <FaGithub />
@@ -396,9 +420,13 @@ const Projects = () => {
                     style={styles.iconButton}
                     onMouseEnter={(e) => {
                       e.currentTarget.style.background = 'rgba(255, 255, 255, 0.1)';
+                      e.currentTarget.style.border = '1px solid rgba(255, 255, 255, 0.3)';
+                      e.currentTarget.style.color = '#ffffff';
                     }}
                     onMouseLeave={(e) => {
                       e.currentTarget.style.background = 'rgba(255, 255, 255, 0.05)';
+                      e.currentTarget.style.border = '1px solid rgba(255, 255, 255, 0.1)';
+                      e.currentTarget.style.color = 'rgba(255, 255, 255, 0.9)';
                     }}
                   >
                     <FaExternalLinkAlt />

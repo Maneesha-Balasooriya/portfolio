@@ -73,20 +73,19 @@ const Education = () => {
       fontSize: '48px',
       fontWeight: '700',
       marginBottom: '16px',
-      background: 'linear-gradient(45deg, #fff 30%, #8b5cf6 70%)',
-      WebkitBackgroundClip: 'text',
-      WebkitTextFillColor: 'transparent',
-      backgroundClip: 'text'
+      color: '#ffffff',
+      textShadow: '0 2px 10px rgba(96, 165, 250, 0.5)'
     },
     titleLine: {
       width: '96px',
       height: '4px',
-      background: 'linear-gradient(45deg, #8b5cf6, #3b82f6)',
+      background: 'linear-gradient(45deg, #60a5fa, #3b82f6)',
       margin: '0 auto 24px',
-      borderRadius: '2px'
+      borderRadius: '2px',
+      boxShadow: '0 2px 10px rgba(96, 165, 250, 0.3)'
     },
     subtitle: {
-      color: 'rgba(255, 255, 255, 0.7)',
+      color: 'rgba(255, 255, 255, 0.9)',
       maxWidth: '768px',
       margin: '0 auto',
       fontSize: '18px',
@@ -103,7 +102,7 @@ const Education = () => {
       transform: 'translateX(-50%)',
       width: '2px',
       height: '100%',
-      background: 'linear-gradient(180deg, #8b5cf6, #3b82f6)',
+      background: 'linear-gradient(180deg, #60a5fa, #3b82f6)',
       display: 'none'
     },
     timelineItem: {
@@ -114,7 +113,7 @@ const Education = () => {
     contentCard: {
       background: 'rgba(255, 255, 255, 0.05)',
       backdropFilter: 'blur(10px)',
-      border: '1px solid rgba(139, 92, 246, 0.1)',
+      border: '1px solid rgba(255, 255, 255, 0.1)',
       borderRadius: '20px',
       padding: '30px',
       transition: 'all 0.3s ease',
@@ -127,7 +126,7 @@ const Education = () => {
       left: 0,
       width: '100%',
       height: '100%',
-      background: 'radial-gradient(circle at 50% 0%, rgba(139, 92, 246, 0.1) 0%, transparent 70%)',
+      background: 'radial-gradient(circle at 50% 0%, rgba(96, 165, 250, 0.1) 0%, transparent 70%)',
       zIndex: -1
     },
     flexStart: {
@@ -139,25 +138,25 @@ const Education = () => {
       width: '60px',
       height: '60px',
       borderRadius: '15px',
-      background: 'linear-gradient(45deg, rgba(139, 92, 246, 0.15), rgba(59, 130, 246, 0.15))',
+      background: 'linear-gradient(45deg, rgba(96, 165, 250, 0.2), rgba(59, 130, 246, 0.2))',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
       marginRight: '20px',
       fontSize: '28px',
-      border: '1px solid rgba(139, 92, 246, 0.2)',
-      boxShadow: '0 10px 20px rgba(139, 92, 246, 0.1)'
+      border: '1px solid rgba(96, 165, 250, 0.3)',
+      boxShadow: '0 10px 20px rgba(96, 165, 250, 0.1)'
     },
     degreeTitle: {
       fontSize: '22px',
       fontWeight: '700',
       marginBottom: '8px',
-      color: 'white'
+      color: '#ffffff'
     },
     periodText: {
       display: 'flex',
       alignItems: 'center',
-      color: '#8b5cf6',
+      color: '#ffffff',
       fontSize: '15px',
       marginBottom: '12px',
       fontWeight: '500'
@@ -169,13 +168,13 @@ const Education = () => {
       marginBottom: '10px',
       fontSize: '15px'
     },
-    purpleIcon: {
-      color: '#8b5cf6',
+    whiteIcon: {
+      color: '#ffffff',
       marginRight: '12px',
       fontSize: '16px'
     },
-    blueIcon: {
-      color: '#3b82f6',
+    lightGrayIcon: {
+      color: '#e6e6e6',
       marginRight: '12px',
       fontSize: '16px'
     },
@@ -185,7 +184,7 @@ const Education = () => {
       fontSize: '16px'
     },
     description: {
-      color: 'rgba(255, 255, 255, 0.7)',
+      color: 'rgba(255, 255, 255, 0.8)',
       margin: '20px 0',
       fontSize: '15px',
       lineHeight: '1.6'
@@ -194,7 +193,7 @@ const Education = () => {
       margin: '20px 0'
     },
     subjectsTitle: {
-      color: '#8b5cf6',
+      color: '#ffffff',
       fontSize: '16px',
       fontWeight: '600',
       marginBottom: '10px',
@@ -209,34 +208,35 @@ const Education = () => {
       marginTop: '10px'
     },
     subjectBadge: {
-      background: 'rgba(139, 92, 246, 0.1)',
-      border: '1px solid rgba(139, 92, 246, 0.2)',
+      background: 'rgba(96, 165, 250, 0.1)',
+      border: '1px solid rgba(96, 165, 250, 0.3)',
       borderRadius: '20px',
       padding: '6px 15px',
       fontSize: '13px',
-      color: 'rgba(255, 255, 255, 0.8)',
+      color: 'rgba(255, 255, 255, 0.9)',
       display: 'flex',
       alignItems: 'center',
-      gap: '6px'
+      gap: '6px',
+      transition: 'all 0.3s ease'
     },
     streamBadge: {
       display: 'inline-flex',
       alignItems: 'center',
       gap: '8px',
-      background: 'linear-gradient(45deg, rgba(139, 92, 246, 0.15), rgba(59, 130, 246, 0.15))',
-      border: '1px solid rgba(139, 92, 246, 0.3)',
+      background: 'linear-gradient(45deg, rgba(96, 165, 250, 0.2), rgba(59, 130, 246, 0.2))',
+      border: '1px solid rgba(96, 165, 250, 0.3)',
       borderRadius: '12px',
       padding: '8px 16px',
       marginTop: '15px',
-      color: 'white',
+      color: '#ffffff',
       fontSize: '14px',
       fontWeight: '500'
     },
     achievementsContainer: {
       marginTop: '20px',
       padding: '15px',
-      background: 'rgba(245, 158, 11, 0.1)',
-      border: '1px solid rgba(245, 158, 11, 0.2)',
+      background: 'rgba(96, 165, 250, 0.1)',
+      border: '1px solid rgba(96, 165, 250, 0.3)',
       borderRadius: '12px'
     },
     achievementItem: {
@@ -248,13 +248,13 @@ const Education = () => {
       fontSize: '14px'
     },
     achievementIcon: {
-      color: '#f59e0b'
+      color: '#ffffff'
     },
     gradesContainer: {
       marginTop: '15px',
       padding: '15px',
-      background: 'rgba(16, 185, 129, 0.1)',
-      border: '1px solid rgba(16, 185, 129, 0.2)',
+      background: 'rgba(96, 165, 250, 0.1)',
+      border: '1px solid rgba(96, 165, 250, 0.3)',
       borderRadius: '12px'
     },
     gradeItem: {
@@ -279,18 +279,22 @@ const Education = () => {
           <div style={styles.timelineLine}></div>
 
           {educationData.map((edu, index) => (
-            <div key={index} style={styles.timelineItem}>
+            <div 
+              key={index} 
+              style={{...styles.timelineItem, '--index': index}} 
+              className="education-card"
+            >
               <div
                 style={styles.contentCard}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.transform = 'translateY(-8px)';
-                  e.currentTarget.style.boxShadow = '0 20px 40px rgba(139, 92, 246, 0.2)';
-                  e.currentTarget.style.border = '1px solid rgba(139, 92, 246, 0.3)';
+                  e.currentTarget.style.boxShadow = '0 20px 40px rgba(96, 165, 250, 0.2)';
+                  e.currentTarget.style.border = '1px solid rgba(96, 165, 250, 0.4)';
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.transform = 'translateY(0)';
                   e.currentTarget.style.boxShadow = 'none';
-                  e.currentTarget.style.border = '1px solid rgba(139, 92, 246, 0.1)';
+                  e.currentTarget.style.border = '1px solid rgba(255, 255, 255, 0.1)';
                 }}
               >
                 <div style={styles.cardGlow}></div>
@@ -302,24 +306,24 @@ const Education = () => {
                   <div style={{ flex: 1 }}>
                     <h3 style={styles.degreeTitle}>{edu.degree}</h3>
                     <div style={styles.periodText}>
-                      <FaCalendarAlt style={{ marginRight: '10px' }} />
+                      <FaCalendarAlt style={{ marginRight: '10px', color: '#60a5fa' }} />
                       <span>{edu.period}</span>
                     </div>
                     
                     <div>
                       <div style={styles.infoItem}>
-                        <FaGraduationCap style={styles.purpleIcon} />
+                        <FaGraduationCap style={{ color: '#60a5fa', marginRight: '12px', fontSize: '16px' }} />
                         <span>{edu.institute}</span>
                       </div>
                       {edu.location && (
                         <div style={styles.infoItem}>
-                          <FaMapMarkerAlt style={styles.blueIcon} />
+                          <FaMapMarkerAlt style={{ color: '#60a5fa', marginRight: '12px', fontSize: '16px' }} />
                           <span>{edu.location}</span>
                         </div>
                       )}
                       {edu.gpa && (
                         <div style={styles.infoItem}>
-                          <FaStar style={styles.yellowIcon} />
+                          <FaStar style={{ color: '#fbbf24', marginRight: '12px', fontSize: '16px' }} />
                           <span>{edu.gpa}</span>
                         </div>
                       )}
@@ -339,8 +343,8 @@ const Education = () => {
                 {edu.grades && (
                   <div style={styles.gradesContainer}>
                     <div style={{ ...styles.infoItem, marginBottom: '10px' }}>
-                      <FaStar style={{ ...styles.yellowIcon, color: '#10b981' }} />
-                      <span style={{ fontWeight: '600', color: '#10b981' }}>Examination Results</span>
+                      <FaStar style={{ color: '#fbbf24', marginRight: '12px', fontSize: '16px' }} />
+                      <span style={{ fontWeight: '600', color: '#ffffff' }}>Examination Results</span>
                     </div>
                     <div style={styles.gradeItem}>{edu.grades}</div>
                   </div>
@@ -349,12 +353,12 @@ const Education = () => {
                 {edu.achievements && (
                   <div style={styles.achievementsContainer}>
                     <div style={{ ...styles.infoItem, marginBottom: '10px' }}>
-                      <FaStar style={styles.achievementIcon} />
-                      <span style={{ fontWeight: '600', color: '#f59e0b' }}>Key Achievements</span>
+                      <FaStar style={{ color: '#ffffff', marginRight: '12px', fontSize: '16px' }} />
+                      <span style={{ fontWeight: '600', color: '#ffffff' }}>Key Achievements</span>
                     </div>
                     {edu.achievements.map((achievement, idx) => (
                       <div key={idx} style={styles.achievementItem}>
-                        <span>•</span>
+                        <span style={{ color: '#60a5fa' }}>•</span>
                         <span>{achievement}</span>
                       </div>
                     ))}
@@ -369,7 +373,18 @@ const Education = () => {
                     </div>
                     <div style={styles.subjectsGrid}>
                       {edu.subjects.map((subject, idx) => (
-                        <div key={idx} style={styles.subjectBadge}>
+                        <div 
+                          key={idx} 
+                          style={styles.subjectBadge}
+                          onMouseEnter={(e) => {
+                            e.currentTarget.style.background = 'rgba(96, 165, 250, 0.2)';
+                            e.currentTarget.style.border = '1px solid rgba(96, 165, 250, 0.5)';
+                          }}
+                          onMouseLeave={(e) => {
+                            e.currentTarget.style.background = 'rgba(96, 165, 250, 0.1)';
+                            e.currentTarget.style.border = '1px solid rgba(96, 165, 250, 0.3)';
+                          }}
+                        >
                           {subject}
                         </div>
                       ))}
@@ -397,8 +412,14 @@ const Education = () => {
 
           .education-card {
             animation: fadeIn 0.6s ease-out forwards;
-            animation-delay: calc(var(--index) * 0.1s);
+            opacity: 0;
           }
+
+          ${educationData.map((_, index) => `
+            .education-card:nth-child(${index + 1}) {
+              animation-delay: ${index * 0.1}s;
+            }
+          `).join('')}
 
           @media (min-width: 768px) {
             .timeline-line {
